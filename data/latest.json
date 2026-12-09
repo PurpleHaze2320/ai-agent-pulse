@@ -1,13 +1,13 @@
 {
   "LangGraph": {
-    "stars": 46002,
-    "forks": 7984,
-    "open_issues": 532,
-    "watchers": 195,
+    "stars": 46045,
+    "forks": 7994,
+    "open_issues": 533,
+    "watchers": 197,
     "language": "Python",
     "license": "MIT",
     "created_at": "2023-08-09T18:33:12Z",
-    "pushed_at": "2026-12-08T17:51:07Z",
+    "pushed_at": "2026-12-09T19:34:37Z",
     "description": "Build resilient agents.",
     "archived": false,
     "default_branch": "main",
@@ -15,6 +15,12 @@
     "name": "LangGraph",
     "category": "orchestration",
     "releases": [
+      {
+        "tag": "1.3.0",
+        "name": "langgraph==1.3.0",
+        "published_at": "2026-12-08T22:33:18Z",
+        "prerelease": false
+      },
       {
         "tag": "cli==0.5.0",
         "name": "langgraph-cli==0.5.0",
@@ -38,49 +44,92 @@
         "name": "langgraph-cli==0.4.44",
         "published_at": "2026-11-25T20:52:34Z",
         "prerelease": false
-      },
-      {
-        "tag": "1.2.24",
-        "name": "langgraph==1.2.24",
-        "published_at": "2026-11-20T01:10:26Z",
-        "prerelease": false
       }
     ],
     "commit_activity": {
-      "total_last_4w": 0,
-      "total_last_12w": 0,
-      "weekly": []
+      "total_last_4w": 79,
+      "total_last_12w": 307,
+      "weekly": [
+        {
+          "week": 1789862400,
+          "total": 8
+        },
+        {
+          "week": 1790467200,
+          "total": 34
+        },
+        {
+          "week": 1791072000,
+          "total": 30
+        },
+        {
+          "week": 1791676800,
+          "total": 31
+        },
+        {
+          "week": 1792281600,
+          "total": 25
+        },
+        {
+          "week": 1792886400,
+          "total": 42
+        },
+        {
+          "week": 1793491200,
+          "total": 33
+        },
+        {
+          "week": 1794096000,
+          "total": 25
+        },
+        {
+          "week": 1794700800,
+          "total": 13
+        },
+        {
+          "week": 1795305600,
+          "total": 6
+        },
+        {
+          "week": 1795910400,
+          "total": 28
+        },
+        {
+          "week": 1796515200,
+          "total": 32
+        }
+      ]
     },
     "contributors": 289,
     "issues": {
-      "open": 389,
-      "closed": 1457,
-      "close_ratio": 0.789
+      "open": 392,
+      "closed": 1456,
+      "close_ratio": 0.788
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 61.1,
+      "pulse_score": 75.8,
       "components": {
-        "star_velocity": 66.3,
-        "release_freshness": 99.7,
-        "issue_health": 78.9,
-        "commit_activity": 0.0,
+        "star_velocity": 61.8,
+        "release_freshness": 100.0,
+        "issue_health": 78.8,
+        "commit_activity": 79.0,
         "community": 57.8,
         "fork_ratio": 69.4
       },
-      "star_velocity_7d": 328,
-      "star_velocity_30d": 1358
+      "star_velocity_7d": 297,
+      "star_velocity_30d": 1349
     }
   },
   "CrewAI": {
-    "stars": 61633,
-    "forks": 9433,
-    "open_issues": 1486,
-    "watchers": 393,
+    "stars": 61656,
+    "forks": 9445,
+    "open_issues": 1466,
+    "watchers": 395,
     "language": "Python",
     "license": "MIT",
     "created_at": "2023-10-27T03:26:59Z",
-    "pushed_at": "2026-12-08T15:09:41Z",
+    "pushed_at": "2026-12-09T20:02:48Z",
     "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
     "archived": false,
     "default_branch": "main",
@@ -88,6 +137,12 @@
     "name": "CrewAI",
     "category": "multi-agent",
     "releases": [
+      {
+        "tag": "1.15.51",
+        "name": "1.15.51",
+        "published_at": "2026-12-08T22:39:36Z",
+        "prerelease": false
+      },
       {
         "tag": "1.15.50",
         "name": "1.15.50",
@@ -111,17 +166,11 @@
         "name": "1.15.47",
         "published_at": "2026-11-30T13:42:56Z",
         "prerelease": false
-      },
-      {
-        "tag": "1.15.46",
-        "name": "1.15.46",
-        "published_at": "2026-11-30T10:30:21Z",
-        "prerelease": false
       }
     ],
     "commit_activity": {
-      "total_last_4w": 140,
-      "total_last_12w": 440,
+      "total_last_4w": 150,
+      "total_last_12w": 450,
       "weekly": [
         {
           "week": 1789862400,
@@ -169,36 +218,36 @@
         },
         {
           "week": 1796515200,
-          "total": 9
+          "total": 19
         }
       ]
     },
-    "contributors": 396,
+    "contributors": 398,
     "issues": {
-      "open": 436,
-      "closed": 2758,
-      "close_ratio": 0.863
+      "open": 401,
+      "closed": 2800,
+      "close_ratio": 0.875
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 78.0,
+      "pulse_score": 77.9,
       "components": {
-        "star_velocity": 45.0,
-        "release_freshness": 99.0,
-        "issue_health": 86.3,
+        "star_velocity": 42.9,
+        "release_freshness": 100.0,
+        "issue_health": 87.5,
         "commit_activity": 100,
-        "community": 79.2,
-        "fork_ratio": 61.2
+        "community": 79.6,
+        "fork_ratio": 61.3
       },
-      "star_velocity_7d": 215,
-      "star_velocity_30d": 993
+      "star_velocity_7d": 203,
+      "star_velocity_30d": 967
     }
   },
   "AutoGen": {
-    "stars": 61976,
-    "forks": 9457,
-    "open_issues": 1175,
-    "watchers": 540,
+    "stars": 61982,
+    "forks": 9462,
+    "open_issues": 1174,
+    "watchers": 544,
     "language": "Python",
     "license": "CC-BY-4.0",
     "created_at": "2023-08-18T11:43:45Z",
@@ -297,34 +346,34 @@
     },
     "contributors": 443,
     "issues": {
-      "open": 566,
+      "open": 565,
       "closed": 2532,
-      "close_ratio": 0.817
+      "close_ratio": 0.818
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 28.5,
+      "pulse_score": 28.8,
       "components": {
-        "star_velocity": 5.0,
+        "star_velocity": 6.1,
         "release_freshness": 0,
-        "issue_health": 81.7,
+        "issue_health": 81.8,
         "commit_activity": 0.0,
         "community": 88.6,
-        "fork_ratio": 61.0
+        "fork_ratio": 61.1
       },
-      "star_velocity_7d": 11,
-      "star_velocity_30d": 229
+      "star_velocity_7d": 20,
+      "star_velocity_30d": 223
     }
   },
   "LlamaIndex": {
-    "stars": 53191,
-    "forks": 8758,
-    "open_issues": 1755,
-    "watchers": 301,
+    "stars": 53200,
+    "forks": 8770,
+    "open_issues": 1763,
+    "watchers": 303,
     "language": "Python",
     "license": "MIT",
     "created_at": "2022-11-02T04:24:54Z",
-    "pushed_at": "2026-12-08T02:45:04Z",
+    "pushed_at": "2026-12-08T21:27:34Z",
     "description": "LlamaIndex is the document processing platform for AI",
     "archived": false,
     "default_branch": "main",
@@ -419,34 +468,34 @@
     },
     "contributors": 476,
     "issues": {
-      "open": 491,
+      "open": 494,
       "closed": 7113,
       "close_ratio": 0.935
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 65.1,
+      "pulse_score": 64.8,
       "components": {
-        "star_velocity": 18.2,
-        "release_freshness": 92.0,
+        "star_velocity": 17.2,
+        "release_freshness": 91.7,
         "issue_health": 93.5,
         "commit_activity": 60.0,
         "community": 95.2,
         "fork_ratio": 65.9
       },
-      "star_velocity_7d": 93,
-      "star_velocity_30d": 347
+      "star_velocity_7d": 86,
+      "star_velocity_30d": 343
     }
   },
   "Haystack": {
-    "stars": 27186,
-    "forks": 3555,
-    "open_issues": 141,
-    "watchers": 164,
+    "stars": 27193,
+    "forks": 3560,
+    "open_issues": 148,
+    "watchers": 165,
     "language": "Python",
     "license": "Apache-2.0",
     "created_at": "2019-11-14T09:05:28Z",
-    "pushed_at": "2026-12-08T17:23:42Z",
+    "pushed_at": "2026-12-09T17:34:55Z",
     "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
     "archived": false,
     "default_branch": "main",
@@ -454,6 +503,12 @@
     "name": "Haystack",
     "category": "pipeline",
     "releases": [
+      {
+        "tag": "v3.6.0-rc1",
+        "name": "v3.6.0-rc1",
+        "published_at": "2026-12-09T11:07:49Z",
+        "prerelease": true
+      },
       {
         "tag": "v3.5.0",
         "name": "v3.5.0",
@@ -477,17 +532,11 @@
         "name": "v2.31.1-rc1",
         "published_at": "2026-11-02T16:51:31Z",
         "prerelease": true
-      },
-      {
-        "tag": "v3.4.1",
-        "name": "v3.4.1",
-        "published_at": "2026-10-21T19:10:58Z",
-        "prerelease": false
       }
     ],
     "commit_activity": {
-      "total_last_4w": 213,
-      "total_last_12w": 767,
+      "total_last_4w": 228,
+      "total_last_12w": 782,
       "weekly": [
         {
           "week": 1789862400,
@@ -535,40 +584,40 @@
         },
         {
           "week": 1796515200,
-          "total": 36
+          "total": 51
         }
       ]
     },
-    "contributors": 450,
+    "contributors": 451,
     "issues": {
-      "open": 93,
-      "closed": 4652,
+      "open": 96,
+      "closed": 4654,
       "close_ratio": 0.98
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 69.3,
+      "pulse_score": 71.1,
       "components": {
-        "star_velocity": 9.0,
-        "release_freshness": 90.7,
+        "star_velocity": 8.7,
+        "release_freshness": 100.0,
         "issue_health": 98.0,
         "commit_activity": 100,
-        "community": 90.0,
-        "fork_ratio": 52.3
+        "community": 90.2,
+        "fork_ratio": 52.4
       },
-      "star_velocity_7d": 38,
-      "star_velocity_30d": 244
+      "star_velocity_7d": 37,
+      "star_velocity_30d": 235
     }
   },
   "PydanticAI": {
-    "stars": 21603,
-    "forks": 3417,
-    "open_issues": 2589,
-    "watchers": 116,
+    "stars": 21618,
+    "forks": 3424,
+    "open_issues": 2591,
+    "watchers": 117,
     "language": "Python",
     "license": "MIT",
     "created_at": "2024-06-21T15:55:04Z",
-    "pushed_at": "2026-12-08T17:54:36Z",
+    "pushed_at": "2026-12-09T20:16:58Z",
     "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
     "archived": false,
     "default_branch": "main",
@@ -583,6 +632,18 @@
         "prerelease": true
       },
       {
+        "tag": "v2.80.0",
+        "name": "v2.80.0 (2026-12-08)",
+        "published_at": "2026-12-09T00:06:06Z",
+        "prerelease": false
+      },
+      {
+        "tag": "v1.107.12",
+        "name": "v1.107.12 (2026-12-08)",
+        "published_at": "2026-12-09T00:09:35Z",
+        "prerelease": false
+      },
+      {
         "tag": "v2.79.0",
         "name": "v2.79.0 (2026-12-04)",
         "published_at": "2026-12-04T21:37:44Z",
@@ -593,55 +654,92 @@
         "name": "v2.78.0 (2026-12-02)",
         "published_at": "2026-12-02T16:07:21Z",
         "prerelease": false
-      },
-      {
-        "tag": "v2.77.0",
-        "name": "v2.77.0 (2026-11-27)",
-        "published_at": "2026-11-27T23:32:31Z",
-        "prerelease": false
-      },
-      {
-        "tag": "v2.76.0",
-        "name": "v2.76.0 (2026-11-26)",
-        "published_at": "2026-11-26T23:49:06Z",
-        "prerelease": false
       }
     ],
     "commit_activity": {
-      "total_last_4w": 0,
-      "total_last_12w": 0,
-      "weekly": []
+      "total_last_4w": 1341,
+      "total_last_12w": 3561,
+      "weekly": [
+        {
+          "week": 1789862400,
+          "total": 194
+        },
+        {
+          "week": 1790467200,
+          "total": 302
+        },
+        {
+          "week": 1791072000,
+          "total": 188
+        },
+        {
+          "week": 1791676800,
+          "total": 247
+        },
+        {
+          "week": 1792281600,
+          "total": 394
+        },
+        {
+          "week": 1792886400,
+          "total": 392
+        },
+        {
+          "week": 1793491200,
+          "total": 248
+        },
+        {
+          "week": 1794096000,
+          "total": 255
+        },
+        {
+          "week": 1794700800,
+          "total": 299
+        },
+        {
+          "week": 1795305600,
+          "total": 356
+        },
+        {
+          "week": 1795910400,
+          "total": 465
+        },
+        {
+          "week": 1796515200,
+          "total": 221
+        }
+      ]
     },
     "contributors": 474,
     "issues": {
-      "open": 1826,
-      "closed": 4674,
+      "open": 1856,
+      "closed": 4739,
       "close_ratio": 0.719
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 48.3,
+      "pulse_score": 67.9,
       "components": {
-        "star_velocity": 23.7,
-        "release_freshness": 79.0,
+        "star_velocity": 22.2,
+        "release_freshness": 78.7,
         "issue_health": 71.9,
-        "commit_activity": 0.0,
+        "commit_activity": 100,
         "community": 94.8,
-        "fork_ratio": 63.3
+        "fork_ratio": 63.4
       },
-      "star_velocity_7d": 114,
-      "star_velocity_30d": 517
+      "star_velocity_7d": 103,
+      "star_velocity_30d": 516
     }
   },
   "Agno": {
-    "stars": 43430,
-    "forks": 6410,
-    "open_issues": 2053,
-    "watchers": 236,
+    "stars": 43442,
+    "forks": 6426,
+    "open_issues": 2068,
+    "watchers": 237,
     "language": "Python",
     "license": "Apache-2.0",
     "created_at": "2022-05-04T15:23:02Z",
-    "pushed_at": "2026-12-08T17:51:25Z",
+    "pushed_at": "2026-12-09T16:13:36Z",
     "description": "The self-managing agent platform",
     "archived": false,
     "default_branch": "main",
@@ -649,6 +747,12 @@
     "name": "Agno",
     "category": "multi-agent",
     "releases": [
+      {
+        "tag": "v3.3.2",
+        "name": "v3.3.2",
+        "published_at": "2026-12-08T21:27:21Z",
+        "prerelease": false
+      },
       {
         "tag": "v3.3.1",
         "name": "v3.3.1",
@@ -672,49 +776,92 @@
         "name": "v3.2.0",
         "published_at": "2026-11-12T17:47:14Z",
         "prerelease": false
-      },
-      {
-        "tag": "v3.1.12",
-        "name": "v3.1.12",
-        "published_at": "2026-10-29T14:00:55Z",
-        "prerelease": false
       }
     ],
     "commit_activity": {
-      "total_last_4w": 0,
-      "total_last_12w": 0,
-      "weekly": []
+      "total_last_4w": 188,
+      "total_last_12w": 488,
+      "weekly": [
+        {
+          "week": 1789862400,
+          "total": 38
+        },
+        {
+          "week": 1790467200,
+          "total": 15
+        },
+        {
+          "week": 1791072000,
+          "total": 39
+        },
+        {
+          "week": 1791676800,
+          "total": 41
+        },
+        {
+          "week": 1792281600,
+          "total": 57
+        },
+        {
+          "week": 1792886400,
+          "total": 42
+        },
+        {
+          "week": 1793491200,
+          "total": 23
+        },
+        {
+          "week": 1794096000,
+          "total": 45
+        },
+        {
+          "week": 1794700800,
+          "total": 26
+        },
+        {
+          "week": 1795305600,
+          "total": 68
+        },
+        {
+          "week": 1795910400,
+          "total": 62
+        },
+        {
+          "week": 1796515200,
+          "total": 32
+        }
+      ]
     },
     "contributors": 442,
     "issues": {
-      "open": 1084,
-      "closed": 2459,
-      "close_ratio": 0.694
+      "open": 1092,
+      "closed": 2462,
+      "close_ratio": 0.693
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 48.9,
+      "pulse_score": 69.1,
       "components": {
-        "star_velocity": 15.2,
-        "release_freshness": 99.7,
-        "issue_health": 69.4,
-        "commit_activity": 0.0,
+        "star_velocity": 15.8,
+        "release_freshness": 100.0,
+        "issue_health": 69.3,
+        "commit_activity": 100,
         "community": 88.4,
-        "fork_ratio": 59.0
+        "fork_ratio": 59.2
       },
-      "star_velocity_7d": 74,
-      "star_velocity_30d": 326
+      "star_velocity_7d": 78,
+      "star_velocity_30d": 324
     }
   },
   "Google ADK": {
-    "stars": 22597,
-    "forks": 4529,
-    "open_issues": 758,
-    "watchers": 159,
+    "stars": 22607,
+    "forks": 4538,
+    "open_issues": 760,
+    "watchers": 161,
     "language": "Python",
     "license": "Apache-2.0",
     "created_at": "2025-04-01T20:44:40Z",
-    "pushed_at": "2026-12-08T12:15:31Z",
+    "pushed_at": "2026-12-09T19:31:15Z",
     "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
     "archived": false,
     "default_branch": "main",
@@ -722,6 +869,12 @@
     "name": "Google ADK",
     "category": "orchestration",
     "releases": [
+      {
+        "tag": "v2.16.1",
+        "name": "v2.16.1",
+        "published_at": "2026-12-09T18:38:31Z",
+        "prerelease": false
+      },
       {
         "tag": "v2.16.0",
         "name": "v2.16.0",
@@ -745,98 +898,43 @@
         "name": "v2.14.1",
         "published_at": "2026-11-12T21:30:11Z",
         "prerelease": false
-      },
-      {
-        "tag": "v2.14.0",
-        "name": "v2.14.0",
-        "published_at": "2026-11-07T00:58:18Z",
-        "prerelease": false
       }
     ],
     "commit_activity": {
-      "total_last_4w": 161,
-      "total_last_12w": 1138,
-      "weekly": [
-        {
-          "week": 1789862400,
-          "total": 132
-        },
-        {
-          "week": 1790467200,
-          "total": 130
-        },
-        {
-          "week": 1791072000,
-          "total": 138
-        },
-        {
-          "week": 1791676800,
-          "total": 159
-        },
-        {
-          "week": 1792281600,
-          "total": 109
-        },
-        {
-          "week": 1792886400,
-          "total": 130
-        },
-        {
-          "week": 1793491200,
-          "total": 115
-        },
-        {
-          "week": 1794096000,
-          "total": 64
-        },
-        {
-          "week": 1794700800,
-          "total": 66
-        },
-        {
-          "week": 1795305600,
-          "total": 28
-        },
-        {
-          "week": 1795910400,
-          "total": 42
-        },
-        {
-          "week": 1796515200,
-          "total": 25
-        }
-      ]
+      "total_last_4w": 0,
+      "total_last_12w": 0,
+      "weekly": []
     },
-    "contributors": 433,
+    "contributors": 435,
     "issues": {
-      "open": 347,
-      "closed": 3283,
-      "close_ratio": 0.904
+      "open": 343,
+      "closed": 3293,
+      "close_ratio": 0.906
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 76.1,
+      "pulse_score": 55.7,
       "components": {
-        "star_velocity": 24.3,
-        "release_freshness": 98.7,
-        "issue_health": 90.4,
-        "commit_activity": 100,
-        "community": 86.6,
-        "fork_ratio": 80.2
+        "star_velocity": 21.5,
+        "release_freshness": 100.0,
+        "issue_health": 90.6,
+        "commit_activity": 0.0,
+        "community": 87.0,
+        "fork_ratio": 80.3
       },
-      "star_velocity_7d": 125,
-      "star_velocity_30d": 455
+      "star_velocity_7d": 106,
+      "star_velocity_30d": 447
     }
   },
   "Mastra": {
-    "stars": 30088,
-    "forks": 3193,
-    "open_issues": 770,
-    "watchers": 106,
+    "stars": 30111,
+    "forks": 3201,
+    "open_issues": 798,
+    "watchers": 107,
     "language": "TypeScript",
     "license": "NOASSERTION",
     "created_at": "2024-08-06T20:44:31Z",
-    "pushed_at": "2026-12-08T17:54:43Z",
+    "pushed_at": "2026-12-09T20:11:42Z",
     "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
     "archived": false,
     "default_branch": "main",
@@ -844,6 +942,12 @@
     "name": "Mastra",
     "category": "typescript",
     "releases": [
+      {
+        "tag": "@mastra/core@1.88.0",
+        "name": "December 9, 2026",
+        "published_at": "2026-12-09T20:00:10Z",
+        "prerelease": false
+      },
       {
         "tag": "@mastra/core@1.87.0",
         "name": "December 2, 2026",
@@ -867,17 +971,11 @@
         "name": "November 12, 2026",
         "published_at": "2026-11-13T14:32:29Z",
         "prerelease": false
-      },
-      {
-        "tag": "@mastra/core@1.82.0",
-        "name": "November 4, 2026",
-        "published_at": "2026-11-04T10:59:56Z",
-        "prerelease": false
       }
     ],
     "commit_activity": {
-      "total_last_4w": 2196,
-      "total_last_12w": 7132,
+      "total_last_4w": 2291,
+      "total_last_12w": 7227,
       "weekly": [
         {
           "week": 1789862400,
@@ -925,40 +1023,40 @@
         },
         {
           "week": 1796515200,
-          "total": 225
+          "total": 320
         }
       ]
     },
     "contributors": 463,
     "issues": {
-      "open": 500,
-      "closed": 7350,
+      "open": 506,
+      "closed": 7367,
       "close_ratio": 0.936
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 74.7,
+      "pulse_score": 74.6,
       "components": {
-        "star_velocity": 29.8,
-        "release_freshness": 98.3,
+        "star_velocity": 28.3,
+        "release_freshness": 100.0,
         "issue_health": 93.6,
         "commit_activity": 100,
         "community": 92.6,
-        "fork_ratio": 42.4
+        "fork_ratio": 42.5
       },
-      "star_velocity_7d": 140,
-      "star_velocity_30d": 682
+      "star_velocity_7d": 129,
+      "star_velocity_30d": 680
     }
   },
   "OpenAI Agents SDK": {
-    "stars": 31098,
-    "forks": 5194,
-    "open_issues": 36,
-    "watchers": 230,
+    "stars": 31122,
+    "forks": 5197,
+    "open_issues": 13,
+    "watchers": 231,
     "language": "Python",
     "license": "MIT",
     "created_at": "2025-03-11T03:42:36Z",
-    "pushed_at": "2026-12-08T17:55:01Z",
+    "pushed_at": "2026-12-09T19:52:14Z",
     "description": "A lightweight, powerful framework for multi-agent workflows",
     "archived": false,
     "default_branch": "main",
@@ -966,6 +1064,18 @@
     "name": "OpenAI Agents SDK",
     "category": "orchestration",
     "releases": [
+      {
+        "tag": "v1.0.0-alpha.6",
+        "name": "OpenAI Agents SDK v1.0.0-alpha.6",
+        "published_at": "2026-12-09T05:58:13Z",
+        "prerelease": true
+      },
+      {
+        "tag": "v0.27.0",
+        "name": "v0.27.0",
+        "published_at": "2026-12-09T18:22:19Z",
+        "prerelease": false
+      },
       {
         "tag": "v1.0.0-alpha.5",
         "name": "OpenAI Agents SDK v1.0.0-alpha.5",
@@ -983,23 +1093,11 @@
         "name": "OpenAI Agents SDK v1.0.0-alpha.3",
         "published_at": "2026-12-02T08:37:55Z",
         "prerelease": true
-      },
-      {
-        "tag": "v0.26.2",
-        "name": "v0.26.2",
-        "published_at": "2026-12-01T18:40:44Z",
-        "prerelease": false
-      },
-      {
-        "tag": "v0.26.1",
-        "name": "v0.26.1",
-        "published_at": "2026-11-30T18:53:08Z",
-        "prerelease": false
       }
     ],
     "commit_activity": {
-      "total_last_4w": 187,
-      "total_last_12w": 485,
+      "total_last_4w": 211,
+      "total_last_12w": 509,
       "weekly": [
         {
           "week": 1789862400,
@@ -1047,40 +1145,40 @@
         },
         {
           "week": 1796515200,
-          "total": 31
+          "total": 55
         }
       ]
     },
     "contributors": 403,
     "issues": {
-      "open": 15,
-      "closed": 1759,
-      "close_ratio": 0.992
+      "open": 10,
+      "closed": 1770,
+      "close_ratio": 0.994
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 75.9,
+      "pulse_score": 75.8,
       "components": {
-        "star_velocity": 25.2,
+        "star_velocity": 24.7,
         "release_freshness": 100.0,
-        "issue_health": 99.2,
+        "issue_health": 99.4,
         "commit_activity": 100,
         "community": 80.6,
         "fork_ratio": 66.8
       },
-      "star_velocity_7d": 122,
-      "star_velocity_30d": 542
+      "star_velocity_7d": 118,
+      "star_velocity_30d": 545
     }
   },
   "Smolagents": {
-    "stars": 30724,
-    "forks": 3316,
-    "open_issues": 660,
-    "watchers": 137,
+    "stars": 30741,
+    "forks": 3321,
+    "open_issues": 665,
+    "watchers": 138,
     "language": "Python",
     "license": "Apache-2.0",
     "created_at": "2024-12-05T11:28:04Z",
-    "pushed_at": "2026-12-06T08:04:20Z",
+    "pushed_at": "2026-12-09T15:44:54Z",
     "description": "\ud83e\udd17 smolagents: a barebones library for agents that think in code.",
     "archived": false,
     "default_branch": "main",
@@ -1120,8 +1218,8 @@
       }
     ],
     "commit_activity": {
-      "total_last_4w": 30,
-      "total_last_12w": 35,
+      "total_last_4w": 31,
+      "total_last_12w": 36,
       "weekly": [
         {
           "week": 1789862400,
@@ -1169,40 +1267,40 @@
         },
         {
           "week": 1796515200,
-          "total": 1
+          "total": 2
         }
       ]
     },
     "contributors": 219,
     "issues": {
       "open": 486,
-      "closed": 566,
+      "closed": 567,
       "close_ratio": 0.538
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
       "pulse_score": 35.3,
       "components": {
-        "star_velocity": 21.4,
-        "release_freshness": 35.7,
+        "star_velocity": 20.9,
+        "release_freshness": 35.3,
         "issue_health": 53.8,
-        "commit_activity": 30.0,
+        "commit_activity": 31.0,
         "community": 43.8,
         "fork_ratio": 43.2
       },
-      "star_velocity_7d": 104,
-      "star_velocity_30d": 458
+      "star_velocity_7d": 100,
+      "star_velocity_30d": 462
     }
   },
   "Claude Agent SDK": {
-    "stars": 158508,
-    "forks": 25222,
-    "open_issues": 14428,
-    "watchers": 929,
+    "stars": 158662,
+    "forks": 25249,
+    "open_issues": 14117,
+    "watchers": 930,
     "language": "TypeScript",
     "license": "Unknown",
     "created_at": "2025-02-22T17:41:21Z",
-    "pushed_at": "2026-12-08T15:19:13Z",
+    "pushed_at": "2026-12-09T18:10:16Z",
     "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
     "archived": false,
     "default_branch": "main",
@@ -1210,6 +1308,12 @@
     "name": "Claude Agent SDK",
     "category": "orchestration",
     "releases": [
+      {
+        "tag": "v2.1.340",
+        "name": "v2.1.340",
+        "published_at": "2026-12-08T22:05:51Z",
+        "prerelease": false
+      },
       {
         "tag": "v2.1.339",
         "name": "v2.1.339",
@@ -1233,17 +1337,11 @@
         "name": "v2.1.335",
         "published_at": "2026-12-03T00:17:36Z",
         "prerelease": false
-      },
-      {
-        "tag": "v2.1.334",
-        "name": "v2.1.334",
-        "published_at": "2026-12-01T22:12:28Z",
-        "prerelease": false
       }
     ],
     "commit_activity": {
-      "total_last_4w": 225,
-      "total_last_12w": 374,
+      "total_last_4w": 235,
+      "total_last_12w": 384,
       "weekly": [
         {
           "week": 1789862400,
@@ -1291,35 +1389,35 @@
         },
         {
           "week": 1796515200,
-          "total": 7
+          "total": 17
         }
       ]
     },
     "contributors": 57,
     "issues": {
-      "open": 13801,
-      "closed": 98220,
-      "close_ratio": 0.877
+      "open": 13489,
+      "closed": 98928,
+      "close_ratio": 0.88
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
       "pulse_score": 85.7,
       "components": {
         "star_velocity": 100,
         "release_freshness": 100.0,
-        "issue_health": 87.7,
+        "issue_health": 88.0,
         "commit_activity": 100,
         "community": 11.4,
-        "fork_ratio": 63.6
+        "fork_ratio": 63.7
       },
-      "star_velocity_7d": 713,
-      "star_velocity_30d": 3558
+      "star_velocity_7d": 715,
+      "star_velocity_30d": 3600
     }
   },
   "Semantic Kernel": {
-    "stars": 28855,
+    "stars": 28862,
     "forks": 4911,
-    "open_issues": 444,
+    "open_issues": 445,
     "watchers": 296,
     "language": "C#",
     "license": "MIT",
@@ -1423,30 +1521,30 @@
       "closed": 4958,
       "close_ratio": 0.976
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 61.0,
+      "pulse_score": 60.9,
       "components": {
-        "star_velocity": 6.4,
-        "release_freshness": 100.0,
+        "star_velocity": 6.3,
+        "release_freshness": 99.7,
         "issue_health": 97.6,
         "commit_activity": 44.0,
         "community": 91.8,
         "fork_ratio": 68.1
       },
-      "star_velocity_7d": 34,
-      "star_velocity_30d": 108
+      "star_velocity_7d": 33,
+      "star_velocity_30d": 114
     }
   },
   "DSPy": {
-    "stars": 39431,
-    "forks": 3598,
-    "open_issues": 899,
-    "watchers": 215,
+    "stars": 39456,
+    "forks": 3599,
+    "open_issues": 903,
+    "watchers": 216,
     "language": "Python",
     "license": "MIT",
     "created_at": "2023-01-09T21:01:51Z",
-    "pushed_at": "2026-12-08T14:11:08Z",
+    "pushed_at": "2026-12-09T14:15:03Z",
     "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
     "archived": false,
     "default_branch": "main",
@@ -1486,8 +1584,8 @@
       }
     ],
     "commit_activity": {
-      "total_last_4w": 12,
-      "total_last_12w": 162,
+      "total_last_4w": 14,
+      "total_last_12w": 164,
       "weekly": [
         {
           "week": 1789862400,
@@ -1535,47 +1633,53 @@
         },
         {
           "week": 1796515200,
-          "total": 2
+          "total": 4
         }
       ]
     },
     "contributors": 410,
     "issues": {
-      "open": 367,
+      "open": 368,
       "closed": 1413,
-      "close_ratio": 0.794
+      "close_ratio": 0.793
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 49.4,
+      "pulse_score": 50.0,
       "components": {
-        "star_velocity": 20.6,
-        "release_freshness": 90.7,
-        "issue_health": 79.4,
-        "commit_activity": 12.0,
+        "star_velocity": 21.6,
+        "release_freshness": 90.3,
+        "issue_health": 79.3,
+        "commit_activity": 14.0,
         "community": 82.0,
         "fork_ratio": 36.5
       },
-      "star_velocity_7d": 98,
-      "star_velocity_30d": 460
+      "star_velocity_7d": 104,
+      "star_velocity_30d": 472
     }
   },
   "BrowserUse": {
-    "stars": 123052,
-    "forks": 13791,
-    "open_issues": 579,
-    "watchers": 473,
+    "stars": 123131,
+    "forks": 13792,
+    "open_issues": 585,
+    "watchers": 474,
     "language": "Python",
     "license": "MIT",
     "created_at": "2024-10-31T16:00:56Z",
-    "pushed_at": "2026-12-07T17:30:46Z",
-    "description": "Browser Use: open source browser agent infrastructure",
+    "pushed_at": "2026-12-09T15:50:25Z",
+    "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
     "archived": false,
     "default_branch": "main",
     "repo": "browser-use/browser-use",
     "name": "BrowserUse",
     "category": "web-agent",
     "releases": [
+      {
+        "tag": "1.0.12",
+        "name": "1.0.12",
+        "published_at": "2026-12-08T21:30:45Z",
+        "prerelease": false
+      },
       {
         "tag": "1.0.11",
         "name": "1.0.11",
@@ -1599,17 +1703,11 @@
         "name": "browser-use 1.0.8",
         "published_at": "2026-11-22T03:30:41Z",
         "prerelease": false
-      },
-      {
-        "tag": "1.0.8rc1",
-        "name": "1.0.8rc1: release candidate for 1.0.8",
-        "published_at": "2026-11-20T22:48:28Z",
-        "prerelease": true
       }
     ],
     "commit_activity": {
-      "total_last_4w": 183,
-      "total_last_12w": 1466,
+      "total_last_4w": 207,
+      "total_last_12w": 1490,
       "weekly": [
         {
           "week": 1789862400,
@@ -1653,44 +1751,44 @@
         },
         {
           "week": 1795910400,
-          "total": 36
+          "total": 42
         },
         {
           "week": 1796515200,
-          "total": 9
+          "total": 27
         }
       ]
     },
     "contributors": 361,
     "issues": {
-      "open": 170,
-      "closed": 1606,
+      "open": 171,
+      "closed": 1605,
       "close_ratio": 0.904
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 89.9,
+      "pulse_score": 90.3,
       "components": {
         "star_velocity": 100,
-        "release_freshness": 98.0,
+        "release_freshness": 100.0,
         "issue_health": 90.4,
         "commit_activity": 100,
         "community": 72.2,
         "fork_ratio": 44.8
       },
-      "star_velocity_7d": 541,
-      "star_velocity_30d": 2742
+      "star_velocity_7d": 496,
+      "star_velocity_30d": 2711
     }
   },
   "Composio": {
-    "stars": 31507,
-    "forks": 5023,
+    "stars": 31526,
+    "forks": 5027,
     "open_issues": 142,
-    "watchers": 74,
+    "watchers": 75,
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2024-02-23T13:58:27Z",
-    "pushed_at": "2026-12-08T16:40:30Z",
+    "pushed_at": "2026-12-09T18:33:15Z",
     "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
     "archived": false,
     "default_branch": "next",
@@ -1699,39 +1797,39 @@
     "category": "tooling",
     "releases": [
       {
-        "tag": "py@0.36.0",
-        "name": "py@0.36.0",
-        "published_at": "2026-12-08T16:39:46Z",
-        "prerelease": false
-      },
-      {
-        "tag": "@composio/cli@0.6.6",
-        "name": "CLI @composio/cli@0.6.6",
-        "published_at": "2026-12-08T15:10:13Z",
-        "prerelease": false
-      },
-      {
-        "tag": "@composio/cli@0.6.7-beta.621",
-        "name": "CLI Beta @composio/cli@0.6.7-beta.621",
-        "published_at": "2026-12-08T15:36:04Z",
+        "tag": "first-task-fixtures-2026-12-09-ai-sdk",
+        "name": "First-task fixtures (2026-12-09, Vercel AI SDK)",
+        "published_at": "2026-12-09T11:21:12Z",
         "prerelease": true
       },
       {
-        "tag": "@composio/cli@0.6.6-beta.619",
-        "name": "CLI Beta @composio/cli@0.6.6-beta.619",
-        "published_at": "2026-12-08T12:50:45Z",
+        "tag": "first-task-fixtures-2026-12-09",
+        "name": "First-task fixtures (2026-12-09)",
+        "published_at": "2026-12-09T10:30:59Z",
         "prerelease": true
       },
       {
-        "tag": "@composio/cli@0.6.6-beta.618",
-        "name": "CLI Beta @composio/cli@0.6.6-beta.618",
-        "published_at": "2026-12-08T11:40:20Z",
+        "tag": "first-task-fixtures-2026-12-04",
+        "name": "First-task fixtures (2026-12-04)",
+        "published_at": "2026-12-09T09:58:39Z",
+        "prerelease": true
+      },
+      {
+        "tag": "@composio/cli@0.6.7-beta.624",
+        "name": "CLI Beta @composio/cli@0.6.7-beta.624",
+        "published_at": "2026-12-09T16:51:40Z",
+        "prerelease": true
+      },
+      {
+        "tag": "@composio/cli@0.6.7-beta.623",
+        "name": "CLI Beta @composio/cli@0.6.7-beta.623",
+        "published_at": "2026-12-09T09:16:01Z",
         "prerelease": true
       }
     ],
     "commit_activity": {
-      "total_last_4w": 338,
-      "total_last_12w": 1036,
+      "total_last_4w": 355,
+      "total_last_12w": 1053,
       "weekly": [
         {
           "week": 1789862400,
@@ -1779,29 +1877,29 @@
         },
         {
           "week": 1796515200,
-          "total": 22
+          "total": 39
         }
       ]
     },
     "contributors": 123,
     "issues": {
-      "open": 80,
-      "closed": 828,
-      "close_ratio": 0.912
+      "open": 78,
+      "closed": 831,
+      "close_ratio": 0.914
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 68.5,
+      "pulse_score": 68.6,
       "components": {
-        "star_velocity": 23.9,
+        "star_velocity": 24.3,
         "release_freshness": 100.0,
-        "issue_health": 91.2,
+        "issue_health": 91.4,
         "commit_activity": 100,
         "community": 24.6,
         "fork_ratio": 63.8
       },
-      "star_velocity_7d": 114,
-      "star_velocity_30d": 529
+      "star_velocity_7d": 117,
+      "star_velocity_30d": 528
     }
   },
   "FastAgency": {
@@ -1809,9 +1907,9 @@
     "repo": "airtai/fastagency"
   },
   "Letta": {
-    "stars": 25683,
-    "forks": 2705,
-    "open_issues": 1,
+    "stars": 25693,
+    "forks": 2703,
+    "open_issues": 0,
     "watchers": 144,
     "language": null,
     "license": "Apache-2.0",
@@ -1911,28 +2009,28 @@
     },
     "contributors": 139,
     "issues": {
-      "open": 1,
+      "open": 0,
       "closed": 1303,
-      "close_ratio": 0.999
+      "close_ratio": 1.0
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 31.6,
+      "pulse_score": 31.3,
       "components": {
-        "star_velocity": 13.8,
-        "release_freshness": 30.7,
-        "issue_health": 99.9,
+        "star_velocity": 13.2,
+        "release_freshness": 30.3,
+        "issue_health": 100.0,
         "commit_activity": 0.0,
         "community": 27.8,
         "fork_ratio": 42.1
       },
-      "star_velocity_7d": 67,
-      "star_velocity_30d": 297
+      "star_velocity_7d": 62,
+      "star_velocity_30d": 300
     }
   },
   "Swarm": {
-    "stars": 22242,
-    "forks": 2365,
+    "stars": 22275,
+    "forks": 2368,
     "open_issues": 41,
     "watchers": 297,
     "language": "Python",
@@ -2006,30 +2104,30 @@
       "closed": 10,
       "close_ratio": 0.256
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 10.6,
+      "pulse_score": 11.8,
       "components": {
-        "star_velocity": 8.8,
+        "star_velocity": 13.8,
         "release_freshness": 0,
         "issue_health": 25.6,
         "commit_activity": 0.0,
         "community": 2.8,
         "fork_ratio": 42.5
       },
-      "star_velocity_7d": 49,
-      "star_velocity_30d": 127
+      "star_velocity_7d": 81,
+      "star_velocity_30d": 161
     }
   },
   "AG2": {
-    "stars": 5115,
-    "forks": 819,
-    "open_issues": 132,
-    "watchers": 69,
+    "stars": 5117,
+    "forks": 821,
+    "open_issues": 131,
+    "watchers": 70,
     "language": "Python",
     "license": "Apache-2.0",
     "created_at": "2024-11-11T20:43:34Z",
-    "pushed_at": "2026-12-08T06:57:03Z",
+    "pushed_at": "2026-12-08T21:43:21Z",
     "description": "AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x",
     "archived": false,
     "default_branch": "main",
@@ -2069,8 +2167,8 @@
       }
     ],
     "commit_activity": {
-      "total_last_4w": 82,
-      "total_last_12w": 341,
+      "total_last_4w": 84,
+      "total_last_12w": 345,
       "weekly": [
         {
           "week": 1789862400,
@@ -2090,11 +2188,11 @@
         },
         {
           "week": 1792281600,
-          "total": 31
+          "total": 32
         },
         {
           "week": 1792886400,
-          "total": 32
+          "total": 33
         },
         {
           "week": 1793491200,
@@ -2118,29 +2216,29 @@
         },
         {
           "week": 1796515200,
-          "total": 16
+          "total": 18
         }
       ]
     },
     "contributors": 430,
     "issues": {
-      "open": 30,
-      "closed": 934,
-      "close_ratio": 0.969
+      "open": 28,
+      "closed": 936,
+      "close_ratio": 0.971
     },
-    "tracked_at": "2026-12-08T17:55:37.837159+00:00",
+    "tracked_at": "2026-12-09T20:18:30.068227+00:00",
     "pulse": {
-      "pulse_score": 66.7,
+      "pulse_score": 67.0,
       "components": {
-        "star_velocity": 3.3,
-        "release_freshness": 99.7,
-        "issue_health": 96.9,
-        "commit_activity": 82.0,
+        "star_velocity": 3.1,
+        "release_freshness": 99.3,
+        "issue_health": 97.1,
+        "commit_activity": 84.0,
         "community": 86.0,
-        "fork_ratio": 64.0
+        "fork_ratio": 64.2
       },
-      "star_velocity_7d": 17,
-      "star_velocity_30d": 63
+      "star_velocity_7d": 15,
+      "star_velocity_30d": 64
     }
   }
 }

@@ -6,7 +6,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/PurpleHaze2320/ai-agent-pulse?style=social)](https://github.com/PurpleHaze2320/ai-agent-pulse/stargazers)
 
 > Automated daily tracking of the AI agent framework ecosystem's health, momentum, and trends.
-> Last updated: **2026-12-08 17:56 UTC** | Tracking **19** frameworks
+> Last updated: **2026-12-09 20:19 UTC** | Tracking **19** frameworks
 
 ## How It Works
 
@@ -19,72 +19,72 @@ a living dashboard that shows which frameworks are gaining momentum and which ar
 
 | Rank | Framework | Pulse | Stars | ⭐ 7d | Commits (4w) | Last Release | Category |
 |------|-----------|-------|-------|-------|--------------|--------------|----------|
-| 1 | [BrowserUse](https://github.com/browser-use/browser-use) | 🟢 **89.9** | 123.1k | 🚀 +541 | 183 | 6 days ago | `web-agent` |
-| 2 | [Claude Agent SDK](https://github.com/anthropics/claude-code) | 🟢 **85.7** | 158.5k | 🚀 +713 | 225 | today | `orchestration` |
-| 3 | [CrewAI](https://github.com/crewAIInc/crewAI) | 🟢 **78.0** | 61.6k | 🚀 +215 | 140 | 3 days ago | `multi-agent` |
-| 4 | [Google ADK](https://github.com/google/adk-python) | 🟢 **76.1** | 22.6k | 🚀 +125 | 161 | 4 days ago | `orchestration` |
-| 5 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | 🟢 **75.9** | 31.1k | 🚀 +122 | 187 | today | `orchestration` |
-| 6 | [Mastra](https://github.com/mastra-ai/mastra) | 🟢 **74.7** | 30.1k | 🚀 +140 | 2196 | 5 days ago | `typescript` |
-| 7 | [Haystack](https://github.com/deepset-ai/haystack) | 🟡 **69.3** | 27.2k | 📈 +38 | 213 | 28 days ago | `pipeline` |
-| 8 | [Composio](https://github.com/ComposioHQ/composio) | 🟡 **68.5** | 31.5k | 🚀 +114 | 338 | today | `tooling` |
-| 9 | [AG2](https://github.com/ag2ai/ag2) | 🟡 **66.7** | 5.1k | ↗️ +17 | 82 | 1 day ago | `multi-agent` |
-| 10 | [LlamaIndex](https://github.com/run-llama/llama_index) | 🟡 **65.1** | 53.2k | 📈 +93 | 60 | 24 days ago | `data-agent` |
-| 11 | [LangGraph](https://github.com/langchain-ai/langgraph) | 🟡 **61.1** | 46.0k | 🚀 +328 | 0 | 1 day ago | `orchestration` |
-| 12 | [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | 🟡 **61.0** | 28.9k | 📈 +34 | 44 | today | `enterprise` |
-| 13 | [DSPy](https://github.com/stanfordnlp/dspy) | 🟡 **49.4** | 39.4k | 📈 +98 | 12 | 28 days ago | `optimization` |
-| 14 | [Agno](https://github.com/agno-agi/agno) | 🟡 **48.9** | 43.4k | 📈 +74 | 0 | 1 day ago | `multi-agent` |
-| 15 | [PydanticAI](https://github.com/pydantic/pydantic-ai) | 🟡 **48.3** | 21.6k | 🚀 +114 | 0 | 2 mo ago | `structured` |
-| 16 | [Smolagents](https://github.com/huggingface/smolagents) | 🟠 **35.3** | 30.7k | 🚀 +104 | 30 | 6 mo ago | `lightweight` |
-| 17 | [Letta](https://github.com/letta-ai/letta) | 🟠 **31.6** | 25.7k | 📈 +67 | 0 | 6 mo ago | `memory` |
-| 18 | [AutoGen](https://github.com/microsoft/autogen) | 🟠 **28.5** | 62.0k | ↗️ +11 | 0 | 1y ago | `multi-agent` |
-| 19 | [Swarm](https://github.com/openai/swarm) | 🔴 **10.6** | 22.2k | 📈 +49 | 0 | — | `experimental` |
+| 1 | [BrowserUse](https://github.com/browser-use/browser-use) | 🟢 **90.3** | 123.1k | 🚀 +496 | 207 | today | `web-agent` |
+| 2 | [Claude Agent SDK](https://github.com/anthropics/claude-code) | 🟢 **85.7** | 158.7k | 🚀 +715 | 235 | today | `orchestration` |
+| 3 | [CrewAI](https://github.com/crewAIInc/crewAI) | 🟢 **77.9** | 61.7k | 🚀 +203 | 150 | today | `multi-agent` |
+| 4 | [LangGraph](https://github.com/langchain-ai/langgraph) | 🟢 **75.8** | 46.0k | 🚀 +297 | 79 | today | `orchestration` |
+| 5 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | 🟢 **75.8** | 31.1k | 🚀 +118 | 211 | today | `orchestration` |
+| 6 | [Mastra](https://github.com/mastra-ai/mastra) | 🟢 **74.6** | 30.1k | 🚀 +129 | 2291 | today | `typescript` |
+| 7 | [Haystack](https://github.com/deepset-ai/haystack) | 🟢 **71.1** | 27.2k | 📈 +37 | 228 | today | `pipeline` |
+| 8 | [Agno](https://github.com/agno-agi/agno) | 🟡 **69.1** | 43.4k | 📈 +78 | 188 | today | `multi-agent` |
+| 9 | [Composio](https://github.com/ComposioHQ/composio) | 🟡 **68.6** | 31.5k | 🚀 +117 | 355 | today | `tooling` |
+| 10 | [PydanticAI](https://github.com/pydantic/pydantic-ai) | 🟡 **67.9** | 21.6k | 🚀 +103 | 1341 | 2 mo ago | `structured` |
+| 11 | [AG2](https://github.com/ag2ai/ag2) | 🟡 **67.0** | 5.1k | ↗️ +15 | 84 | 2 days ago | `multi-agent` |
+| 12 | [LlamaIndex](https://github.com/run-llama/llama_index) | 🟡 **64.8** | 53.2k | 📈 +86 | 60 | 25 days ago | `data-agent` |
+| 13 | [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | 🟡 **60.9** | 28.9k | 📈 +33 | 44 | 1 day ago | `enterprise` |
+| 14 | [Google ADK](https://github.com/google/adk-python) | 🟡 **55.7** | 22.6k | 🚀 +106 | 0 | today | `orchestration` |
+| 15 | [DSPy](https://github.com/stanfordnlp/dspy) | 🟡 **50.0** | 39.5k | 🚀 +104 | 14 | 29 days ago | `optimization` |
+| 16 | [Smolagents](https://github.com/huggingface/smolagents) | 🟠 **35.3** | 30.7k | 📈 +100 | 31 | 6 mo ago | `lightweight` |
+| 17 | [Letta](https://github.com/letta-ai/letta) | 🟠 **31.3** | 25.7k | 📈 +62 | 0 | 6 mo ago | `memory` |
+| 18 | [AutoGen](https://github.com/microsoft/autogen) | 🟠 **28.8** | 62.0k | ↗️ +20 | 0 | 1y ago | `multi-agent` |
+| 19 | [Swarm](https://github.com/openai/swarm) | 🔴 **11.8** | 22.3k | 📈 +81 | 0 | — | `experimental` |
 
 ## 📂 By Category
 
-- `data-agent`: **LlamaIndex** (65.1)
-- `enterprise`: **Semantic Kernel** (61.0)
-- `experimental`: **Swarm** (10.6)
+- `data-agent`: **LlamaIndex** (64.8)
+- `enterprise`: **Semantic Kernel** (60.9)
+- `experimental`: **Swarm** (11.8)
 - `lightweight`: **Smolagents** (35.3)
-- `memory`: **Letta** (31.6)
-- `multi-agent`: **CrewAI** (78.0), **AG2** (66.7), **Agno** (48.9), **AutoGen** (28.5)
-- `optimization`: **DSPy** (49.4)
-- `orchestration`: **Claude Agent SDK** (85.7), **Google ADK** (76.1), **OpenAI Agents SDK** (75.9), **LangGraph** (61.1)
-- `pipeline`: **Haystack** (69.3)
-- `structured`: **PydanticAI** (48.3)
-- `tooling`: **Composio** (68.5)
-- `typescript`: **Mastra** (74.7)
-- `web-agent`: **BrowserUse** (89.9)
+- `memory`: **Letta** (31.3)
+- `multi-agent`: **CrewAI** (77.9), **Agno** (69.1), **AG2** (67.0), **AutoGen** (28.8)
+- `optimization`: **DSPy** (50.0)
+- `orchestration`: **Claude Agent SDK** (85.7), **LangGraph** (75.8), **OpenAI Agents SDK** (75.8), **Google ADK** (55.7)
+- `pipeline`: **Haystack** (71.1)
+- `structured`: **PydanticAI** (67.9)
+- `tooling`: **Composio** (68.6)
+- `typescript`: **Mastra** (74.6)
+- `web-agent`: **BrowserUse** (90.3)
 
 ## 🔍 Top 5 — Score Breakdown
 
 | Framework | Star Velocity | Release Freshness | Issue Health | Commit Activity | Community | Fork Ratio |
 |-----------|:---:|:---:|:---:|:---:|:---:|:---:|
-| **BrowserUse** | 100 | 98.0 | 90.4 | 100 | 72.2 | 44.8 |
-| **Claude Agent SDK** | 100 | 100.0 | 87.7 | 100 | 11.4 | 63.6 |
-| **CrewAI** | 45.0 | 99.0 | 86.3 | 100 | 79.2 | 61.2 |
-| **Google ADK** | 24.3 | 98.7 | 90.4 | 100 | 86.6 | 80.2 |
-| **OpenAI Agents SDK** | 25.2 | 100.0 | 99.2 | 100 | 80.6 | 66.8 |
+| **BrowserUse** | 100 | 100.0 | 90.4 | 100 | 72.2 | 44.8 |
+| **Claude Agent SDK** | 100 | 100.0 | 88.0 | 100 | 11.4 | 63.7 |
+| **CrewAI** | 42.9 | 100.0 | 87.5 | 100 | 79.6 | 61.3 |
+| **LangGraph** | 61.8 | 100.0 | 78.8 | 79.0 | 57.8 | 69.4 |
+| **OpenAI Agents SDK** | 24.7 | 100.0 | 99.4 | 100 | 80.6 | 66.8 |
 
 ## 💡 Key Insights
 
-- **Hottest framework**: BrowserUse with a Pulse Score of 89.9
-- **Fastest growing**: Claude Agent SDK gained +713 stars this week
-- **Most active development**: Mastra with 2196 commits in the last 4 weeks
+- **Hottest framework**: BrowserUse with a Pulse Score of 90.3
+- **Fastest growing**: Claude Agent SDK gained +715 stars this week
+- **Most active development**: Mastra with 2291 commits in the last 4 weeks
 - **⚠️ Archived**: AutoGen
 - **Stale releases**: AutoGen, Swarm haven't released in a while
 
 ## 📦 Recent Releases
 
-- **Composio** [`py@0.36.0`](https://github.com/ComposioHQ/composio/releases/tag/py@0.36.0) — today
-- **Semantic Kernel** [`python-1.48.0`](https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0) — today
-- **Claude Agent SDK** [`v2.1.339`](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) — today
-- **OpenAI Agents SDK** [`v1.0.0-alpha.5`](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5) — today *(pre-release)*
-- **LangGraph** [`cli==0.5.0`](https://github.com/langchain-ai/langgraph/releases/tag/cli==0.5.0) — 1 day ago
-- **Agno** [`v3.3.1`](https://github.com/agno-agi/agno/releases/tag/v3.3.1) — 1 day ago
-- **AG2** [`v1.4.1`](https://github.com/ag2ai/ag2/releases/tag/v1.4.1) — 1 day ago
-- **CrewAI** [`1.15.50`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) — 3 days ago
-- **Google ADK** [`v2.16.0`](https://github.com/google/adk-python/releases/tag/v2.16.0) — 4 days ago
-- **Mastra** [`@mastra/core@1.87.0`](https://github.com/mastra-ai/mastra/releases/tag/@mastra/core@1.87.0) — 5 days ago
+- **Mastra** [`@mastra/core@1.88.0`](https://github.com/mastra-ai/mastra/releases/tag/@mastra/core@1.88.0) — today
+- **Google ADK** [`v2.16.1`](https://github.com/google/adk-python/releases/tag/v2.16.1) — today
+- **Composio** [`first-task-fixtures-2026-12-09-ai-sdk`](https://github.com/ComposioHQ/composio/releases/tag/first-task-fixtures-2026-12-09-ai-sdk) — today *(pre-release)*
+- **Haystack** [`v3.6.0-rc1`](https://github.com/deepset-ai/haystack/releases/tag/v3.6.0-rc1) — today *(pre-release)*
+- **OpenAI Agents SDK** [`v1.0.0-alpha.6`](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) — today *(pre-release)*
+- **CrewAI** [`1.15.51`](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51) — today
+- **LangGraph** [`1.3.0`](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0) — today
+- **Claude Agent SDK** [`v2.1.340`](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) — today
+- **BrowserUse** [`1.0.12`](https://github.com/browser-use/browser-use/releases/tag/1.0.12) — today
+- **Agno** [`v3.3.2`](https://github.com/agno-agi/agno/releases/tag/v3.3.2) — today
 
 ## 🚀 Running Locally
 
@@ -132,4 +132,4 @@ The Pulse Score (0–100) is a weighted composite of six signals:
 
 ---
 
-*Powered by GitHub Actions • Data refreshed daily • Last run: 2026-12-08 17:56 UTC*
+*Powered by GitHub Actions • Data refreshed daily • Last run: 2026-12-09 20:19 UTC*
