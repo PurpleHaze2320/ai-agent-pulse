@@ -1,13 +1,6 @@
 {
   "langchain-ai/langgraph": [
     {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 41755,
-      "forks": 7055,
-      "open_issues": 790,
-      "contributors": 279
-    },
-    {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 41810,
       "forks": 7059,
@@ -622,16 +615,16 @@
       "forks": 8049,
       "open_issues": 534,
       "contributors": 290
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 46366,
+      "forks": 8067,
+      "open_issues": 542,
+      "contributors": 290
     }
   ],
   "crewAIInc/crewAI": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 58648,
-      "forks": 8475,
-      "open_issues": 808,
-      "contributors": 330
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 58689,
@@ -1247,16 +1240,16 @@
       "forks": 9522,
       "open_issues": 1137,
       "contributors": 408
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 61923,
+      "forks": 9533,
+      "open_issues": 1196,
+      "contributors": 414
     }
   ],
   "microsoft/autogen": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 61004,
-      "forks": 9220,
-      "open_issues": 1071,
-      "contributors": 444
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 61012,
@@ -1872,16 +1865,16 @@
       "forks": 9471,
       "open_issues": 1171,
       "contributors": 443
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 62001,
+      "forks": 9473,
+      "open_issues": 1171,
+      "contributors": 443
     }
   ],
   "run-llama/llama_index": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 52185,
-      "forks": 8152,
-      "open_issues": 779,
-      "contributors": 476
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 52197,
@@ -2497,16 +2490,16 @@
       "forks": 8812,
       "open_issues": 1822,
       "contributors": 476
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 53270,
+      "forks": 8819,
+      "open_issues": 1829,
+      "contributors": 476
     }
   ],
   "deepset-ai/haystack": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 26521,
-      "forks": 3144,
-      "open_issues": 148,
-      "contributors": 444
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 26526,
@@ -3122,16 +3115,16 @@
       "forks": 3587,
       "open_issues": 175,
       "contributors": 451
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 27245,
+      "forks": 3599,
+      "open_issues": 183,
+      "contributors": 451
     }
   ],
   "pydantic/pydantic-ai": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 19978,
-      "forks": 2720,
-      "open_issues": 900,
-      "contributors": 476
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 20004,
@@ -3747,16 +3740,16 @@
       "forks": 3469,
       "open_issues": 2979,
       "contributors": 474
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 21719,
+      "forks": 3476,
+      "open_issues": 2957,
+      "contributors": 474
     }
   ],
   "agno-agi/agno": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 42197,
-      "forks": 5942,
-      "open_issues": 1453,
-      "contributors": 442
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 42211,
@@ -4372,16 +4365,16 @@
       "forks": 6452,
       "open_issues": 2098,
       "contributors": 442
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 43516,
+      "forks": 6454,
+      "open_issues": 2114,
+      "contributors": 442
     }
   ],
   "google/adk-python": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 21550,
-      "forks": 4012,
-      "open_issues": 497,
-      "contributors": 421
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 21560,
@@ -4997,16 +4990,16 @@
       "forks": 4564,
       "open_issues": 716,
       "contributors": 436
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 22675,
+      "forks": 4567,
+      "open_issues": 710,
+      "contributors": 435
     }
   ],
   "mastra-ai/mastra": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 28096,
-      "forks": 2793,
-      "open_issues": 581,
-      "contributors": 464
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 28129,
@@ -5622,16 +5615,16 @@
       "forks": 3211,
       "open_issues": 847,
       "contributors": 461
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 30211,
+      "forks": 3216,
+      "open_issues": 976,
+      "contributors": 461
     }
   ],
   "openai/openai-agents-python": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 29486,
-      "forks": 4750,
-      "open_issues": 82,
-      "contributors": 378
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 29514,
@@ -6247,16 +6240,16 @@
       "forks": 5244,
       "open_issues": 18,
       "contributors": 403
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 31276,
+      "forks": 5250,
+      "open_issues": 29,
+      "contributors": 403
     }
   ],
   "huggingface/smolagents": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 29347,
-      "forks": 2968,
-      "open_issues": 813,
-      "contributors": 202
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 29360,
@@ -6872,16 +6865,16 @@
       "forks": 3342,
       "open_issues": 684,
       "contributors": 219
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 30834,
+      "forks": 3346,
+      "open_issues": 691,
+      "contributors": 219
     }
   ],
   "anthropics/claude-code": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 145246,
-      "forks": 23387,
-      "open_issues": 12412,
-      "contributors": 54
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 145750,
@@ -7497,16 +7490,16 @@
       "forks": 25178,
       "open_issues": 12092,
       "contributors": 57
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 159398,
+      "forks": 25163,
+      "open_issues": 12228,
+      "contributors": 57
     }
   ],
   "microsoft/semantic-kernel": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 28563,
-      "forks": 4770,
-      "open_issues": 298,
-      "contributors": 402
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 28567,
@@ -8122,16 +8115,16 @@
       "forks": 4927,
       "open_issues": 471,
       "contributors": 459
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 28882,
+      "forks": 4929,
+      "open_issues": 474,
+      "contributors": 459
     }
   ],
   "stanfordnlp/dspy": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 38063,
-      "forks": 3318,
-      "open_issues": 685,
-      "contributors": 407
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 38086,
@@ -8747,16 +8740,16 @@
       "forks": 3618,
       "open_issues": 947,
       "contributors": 410
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 39541,
+      "forks": 3623,
+      "open_issues": 950,
+      "contributors": 410
     }
   ],
   "browser-use/browser-use": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 114780,
-      "forks": 12624,
-      "open_issues": 430,
-      "contributors": 361
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 114896,
@@ -9372,16 +9365,16 @@
       "forks": 13837,
       "open_issues": 563,
       "contributors": 361
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 123607,
+      "forks": 13861,
+      "open_issues": 572,
+      "contributors": 361
     }
   ],
   "ComposioHQ/composio": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 30197,
-      "forks": 4795,
-      "open_issues": 89,
-      "contributors": 98
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 30212,
@@ -9997,16 +9990,16 @@
       "forks": 5040,
       "open_issues": 153,
       "contributors": 123
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 31608,
+      "forks": 5044,
+      "open_issues": 148,
+      "contributors": 123
     }
   ],
   "letta-ai/letta": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 24763,
-      "forks": 2619,
-      "open_issues": 0,
-      "contributors": 139
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 24772,
@@ -10622,16 +10615,16 @@
       "forks": 2706,
       "open_issues": 0,
       "contributors": 139
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 25744,
+      "forks": 2707,
+      "open_issues": 0,
+      "contributors": 139
     }
   ],
   "openai/swarm": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 21982,
-      "forks": 2327,
-      "open_issues": 35,
-      "contributors": 14
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 21986,
@@ -11247,16 +11240,16 @@
       "forks": 2374,
       "open_issues": 42,
       "contributors": 14
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 22319,
+      "forks": 2373,
+      "open_issues": 42,
+      "contributors": 14
     }
   ],
   "ag2ai/ag2": [
-    {
-      "timestamp": "2026-09-16T11:11:50.186528+00:00",
-      "stars": 4930,
-      "forks": 718,
-      "open_issues": 27,
-      "contributors": 430
-    },
     {
       "timestamp": "2026-09-17T11:19:47.573628+00:00",
       "stars": 4935,
@@ -11871,6 +11864,13 @@
       "stars": 5128,
       "forks": 833,
       "open_issues": 140,
+      "contributors": 430
+    },
+    {
+      "timestamp": "2026-12-16T02:04:27.572367+00:00",
+      "stars": 5131,
+      "forks": 838,
+      "open_issues": 139,
       "contributors": 430
     }
   ]
