@@ -3,47 +3,47 @@
 <text x="350" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="#24292f">Commits (Last 4 Weeks)</text>
 <text x="152" y="59" text-anchor="end" font-size="12" fill="#57606a">Mastra</text>
 <rect x="160" y="40" width="480.0" height="28" rx="4" fill="#4caf50" opacity="0.85"/>
-<text x="646.0" y="59" font-size="11" fill="#24292f">1882.0</text>
-<text x="152" y="93" text-anchor="end" font-size="12" fill="#57606a">PydanticAI</text>
-<rect x="160" y="74" width="409.1" height="28" rx="4" fill="#66b261" opacity="0.85"/>
-<text x="575.0967056323061" y="93" font-size="11" fill="#24292f">1604.0</text>
-<text x="152" y="127" text-anchor="end" font-size="12" fill="#57606a">OpenAI Agents SDK</text>
-<rect x="160" y="108" width="79.1" height="28" rx="4" fill="#e1c3b4" opacity="0.85"/>
-<text x="245.06482465462273" y="127" font-size="11" fill="#24292f">310.0</text>
-<text x="152" y="161" text-anchor="end" font-size="12" fill="#57606a">Google ADK</text>
-<rect x="160" y="142" width="76.8" height="28" rx="4" fill="#e2c4b4" opacity="0.85"/>
-<text x="242.769394261424" y="161" font-size="11" fill="#24292f">301.0</text>
-<text x="152" y="195" text-anchor="end" font-size="12" fill="#57606a">Haystack</text>
-<rect x="160" y="176" width="44.1" height="28" rx="4" fill="#eec5bc" opacity="0.85"/>
-<text x="210.12327311370882" y="195" font-size="11" fill="#24292f">173.0</text>
-<text x="152" y="229" text-anchor="end" font-size="12" fill="#57606a">CrewAI</text>
-<rect x="160" y="210" width="41.6" height="28" rx="4" fill="#efc5bd" opacity="0.85"/>
-<text x="207.57279489904357" y="229" font-size="11" fill="#24292f">163.0</text>
-<text x="152" y="263" text-anchor="end" font-size="12" fill="#57606a">Composio</text>
-<rect x="160" y="244" width="35.7" height="28" rx="4" fill="#f1c6bf" opacity="0.85"/>
-<text x="201.7066950053135" y="263" font-size="11" fill="#24292f">140.0</text>
-<text x="152" y="297" text-anchor="end" font-size="12" fill="#57606a">BrowserUse</text>
-<rect x="160" y="278" width="28.8" height="28" rx="4" fill="#f4c6c0" opacity="0.85"/>
-<text x="194.82040382571734" y="297" font-size="11" fill="#24292f">113.0</text>
-<text x="152" y="331" text-anchor="end" font-size="12" fill="#57606a">Agno</text>
-<rect x="160" y="312" width="28.3" height="28" rx="4" fill="#f4c6c0" opacity="0.85"/>
-<text x="194.31030818278427" y="331" font-size="11" fill="#24292f">111.0</text>
-<text x="152" y="365" text-anchor="end" font-size="12" fill="#57606a">Claude Agent SDK</text>
+<text x="646.0" y="59" font-size="11" fill="#24292f">1903.0</text>
+<text x="152" y="93" text-anchor="end" font-size="12" fill="#57606a">OpenAI Agents SDK</text>
+<rect x="160" y="74" width="78.7" height="28" rx="4" fill="#e1c3b4" opacity="0.85"/>
+<text x="244.69679453494484" y="93" font-size="11" fill="#24292f">312.0</text>
+<text x="152" y="127" text-anchor="end" font-size="12" fill="#57606a">Google ADK</text>
+<rect x="160" y="108" width="75.9" height="28" rx="4" fill="#e2c4b5" opacity="0.85"/>
+<text x="241.92222806095637" y="127" font-size="11" fill="#24292f">301.0</text>
+<text x="152" y="161" text-anchor="end" font-size="12" fill="#57606a">Haystack</text>
+<rect x="160" y="142" width="45.4" height="28" rx="4" fill="#eec5bc" opacity="0.85"/>
+<text x="211.40199684708355" y="161" font-size="11" fill="#24292f">180.0</text>
+<text x="152" y="195" text-anchor="end" font-size="12" fill="#57606a">CrewAI</text>
+<rect x="160" y="176" width="41.9" height="28" rx="4" fill="#efc5bd" opacity="0.85"/>
+<text x="207.87073042564373" y="195" font-size="11" fill="#24292f">166.0</text>
+<text x="152" y="229" text-anchor="end" font-size="12" fill="#57606a">Composio</text>
+<rect x="160" y="210" width="35.6" height="28" rx="4" fill="#f1c6bf" opacity="0.85"/>
+<text x="201.56489753021543" y="229" font-size="11" fill="#24292f">141.0</text>
+<text x="152" y="263" text-anchor="end" font-size="12" fill="#57606a">BrowserUse</text>
+<rect x="160" y="244" width="28.5" height="28" rx="4" fill="#f4c6c0" opacity="0.85"/>
+<text x="194.50236468733578" y="263" font-size="11" fill="#24292f">113.0</text>
+<text x="152" y="297" text-anchor="end" font-size="12" fill="#57606a">Agno</text>
+<rect x="160" y="278" width="28.5" height="28" rx="4" fill="#f4c6c0" opacity="0.85"/>
+<text x="194.50236468733578" y="297" font-size="11" fill="#24292f">113.0</text>
+<text x="152" y="331" text-anchor="end" font-size="12" fill="#57606a">Claude Agent SDK</text>
+<rect x="160" y="312" width="25.7" height="28" rx="4" fill="#f5c6c1" opacity="0.85"/>
+<text x="191.72779821334734" y="331" font-size="11" fill="#24292f">102.0</text>
+<text x="152" y="365" text-anchor="end" font-size="12" fill="#57606a">DSPy</text>
 <rect x="160" y="346" width="25.5" height="28" rx="4" fill="#f5c6c1" opacity="0.85"/>
-<text x="191.5047821466525" y="365" font-size="11" fill="#24292f">100.0</text>
-<text x="152" y="399" text-anchor="end" font-size="12" fill="#57606a">DSPy</text>
-<rect x="160" y="380" width="25.2" height="28" rx="4" fill="#f5c6c1" opacity="0.85"/>
-<text x="191.24973432518598" y="399" font-size="11" fill="#24292f">99.0</text>
-<text x="152" y="433" text-anchor="end" font-size="12" fill="#57606a">LangGraph</text>
-<rect x="160" y="414" width="19.6" height="28" rx="4" fill="#f7c6c3" opacity="0.85"/>
-<text x="185.63868225292242" y="433" font-size="11" fill="#24292f">77.0</text>
-<text x="152" y="467" text-anchor="end" font-size="12" fill="#57606a">AG2</text>
-<rect x="160" y="448" width="15.6" height="28" rx="4" fill="#f9c7c4" opacity="0.85"/>
-<text x="181.55791710945803" y="467" font-size="11" fill="#24292f">61.0</text>
-<text x="152" y="501" text-anchor="end" font-size="12" fill="#57606a">Smolagents</text>
-<rect x="160" y="482" width="4.1" height="28" rx="4" fill="#fdc7c6" opacity="0.85"/>
-<text x="170.0807651434644" y="501" font-size="11" fill="#24292f">16.0</text>
-<text x="152" y="535" text-anchor="end" font-size="12" fill="#57606a">LlamaIndex</text>
-<rect x="160" y="516" width="3.6" height="28" rx="4" fill="#fdc7c7" opacity="0.85"/>
-<text x="169.57066950053135" y="535" font-size="11" fill="#24292f">14.0</text>
+<text x="191.4755648975302" y="365" font-size="11" fill="#24292f">101.0</text>
+<text x="152" y="399" text-anchor="end" font-size="12" fill="#57606a">LangGraph</text>
+<rect x="160" y="380" width="19.4" height="28" rx="4" fill="#f7c6c3" opacity="0.85"/>
+<text x="185.42196531791907" y="399" font-size="11" fill="#24292f">77.0</text>
+<text x="152" y="433" text-anchor="end" font-size="12" fill="#57606a">AG2</text>
+<rect x="160" y="414" width="16.9" height="28" rx="4" fill="#f8c7c3" opacity="0.85"/>
+<text x="182.89963215974777" y="433" font-size="11" fill="#24292f">67.0</text>
+<text x="152" y="467" text-anchor="end" font-size="12" fill="#57606a">Smolagents</text>
+<rect x="160" y="448" width="4.0" height="28" rx="4" fill="#fdc7c6" opacity="0.85"/>
+<text x="170.0357330530741" y="467" font-size="11" fill="#24292f">16.0</text>
+<text x="152" y="501" text-anchor="end" font-size="12" fill="#57606a">LlamaIndex</text>
+<rect x="160" y="482" width="3.5" height="28" rx="4" fill="#fdc7c7" opacity="0.85"/>
+<text x="169.53126642143982" y="501" font-size="11" fill="#24292f">14.0</text>
+<text x="152" y="535" text-anchor="end" font-size="12" fill="#57606a">Semantic Kernel</text>
+<rect x="160" y="516" width="3.0" height="28" rx="4" fill="#fdc7c7" opacity="0.85"/>
+<text x="169.02679978980558" y="535" font-size="11" fill="#24292f">12.0</text>
 </svg>
